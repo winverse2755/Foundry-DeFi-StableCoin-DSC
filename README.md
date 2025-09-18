@@ -1,3 +1,5 @@
+# TLDR
+
 1. (Relative Stability) Anchored or pegged -> $1.00
    1. Chainlink price feed
    2. set a function to exchange ETH & BTC -> $$$
